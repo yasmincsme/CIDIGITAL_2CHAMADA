@@ -391,7 +391,7 @@ O módulo `multiplier_top` é sintetizável em qualquer ferramenta RTL moderna.
 
 ## Equipe
 
-- Yasmin Cordeiro Meira
+- Yasmin Cordeiro
 
 ---
 
